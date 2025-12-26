@@ -1,0 +1,5 @@
+site_name: RAG
+repo_url: https://github.com/Gab-Angel/RAG
+
+theme:
+  name: readthedocs
